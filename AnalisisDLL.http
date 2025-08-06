@@ -1,0 +1,6 @@
+@AnalisisDLL_HostAddress = http://localhost:5027
+
+GET {{AnalisisDLL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
